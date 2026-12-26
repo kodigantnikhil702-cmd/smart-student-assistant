@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600&display=swap');
+:root{--bg:#04102b;--panel:#0a1d47;--ink:#e3f1ff;--line:#1e4a94;--accent:#38c8ff;--warn:#ff8fa3;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.5 'Chakra Petch',system-ui,sans-serif;background:linear-gradient(#38c8ff14 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#38c8ff14 1px,transparent 1px) 0 0/32px 32px,var(--bg)}
+main{max-width:36rem;margin:auto;padding:1.5rem 1rem}
+h1{margin:0;font-size:1.8rem;text-shadow:0 0 18px var(--accent)}
+h2{font-size:1.15rem;margin-top:2.2rem;border-bottom:1px solid var(--line);color:var(--accent)}
+#clock{margin-top:.2rem}
+#next{font-size:1.35rem;background:var(--panel);padding:1rem 1.2rem;border:1px solid var(--accent);box-shadow:0 0 24px #38c8ff55;clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px)}
+form{display:flex;flex-wrap:wrap;gap:.5rem}
+input,button{font:inherit;padding:.55rem .7rem;border:1px solid var(--line);border-radius:3px;background:var(--panel);color:var(--ink)}
+#title,#what,#q{flex:1}
+button{cursor:pointer;border-color:var(--accent);margin-bottom:.3rem}
+button:hover{background:var(--accent);color:var(--bg)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ul{list-style:none;padding:0}
+li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.6rem .8rem;margin-bottom:.5rem;background:var(--panel);border-left:3px solid var(--accent)}
+.urgent{color:var(--warn)}
+#timer{--p:100%;width:11rem;height:11rem;margin:1rem auto;display:grid;place-items:center;border-radius:50%;font-size:2.6rem;font-variant-numeric:tabular-nums;background:radial-gradient(closest-side,var(--bg) 84%,transparent 86%),conic-gradient(var(--accent) var(--p),var(--line) 0);box-shadow:0 0 32px #38c8ff66}
+#chat p{white-space:pre-wrap;background:var(--panel);padding:.6rem .8rem}
