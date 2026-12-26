@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Student Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Smart Student Assistant</h1>
+    <p id="clock"></p>
+  </header>
+  <p id="next" aria-live="polite"></p>
+
+  <h2>Exams and assignments</h2>
+  <form id="form">
+    <input id="title" placeholder="PPS exam" aria-label="Title" required>
+    <input id="due" type="datetime-local" aria-label="Due date and time" required>
+    <button>Add</button>
+  </form>
+  <ul id="list"></ul>
+
+  <h2>Focus timer</h2>
+  <p id="timer">25:00</p>
+  <button id="start">Start focus</button>
+  <button id="reset">Reset</button>
+
+  <h2>Expenses this month</h2>
+  <form id="money">
+    <input id="what" placeholder="Bus pass" aria-label="Spent on" required>
+    <input id="amt" type="number" min="1" placeholder="₹" aria-label="Amount in rupees" required>
+    <button>Add</button>
+  </form>
+  <p id="total"></p>
+  <ul id="spends"></ul>
+
+  <h2>Student chatbot</h2>
+  <p>Your question, tasks and expenses are sent to the AI.</p>
+  <div id="chat" aria-live="polite"></div>
+  <button data-q="Explain C pointers with an example">Solve a doubt</button>
+  <button data-q="Review my spending and help me save">Guide my expenses</button>
+  <button data-q="Suggest safe ways I can earn money as a student">Ways to earn</button>
+  <p><label>Solve from photos (any B.Tech subject)<br><input id="photos" type="file" accept="image/*" multiple></label></p>
+  <form id="ask">
+    <input id="q" placeholder="Ask anything" aria-label="Your question" required>
+    <button id="send">Send</button>
+  </form>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
